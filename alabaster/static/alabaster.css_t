@@ -64,8 +64,9 @@ body {
 
 
 div.document {
+    --alabaster-document-top-margin: 30px;
     width: {{ theme_page_width }};
-    margin: 30px auto 0 auto;
+    margin: var(--alabaster-document-top-margin) auto 0 auto;
 }
 
 div.documentwrapper {
@@ -567,6 +568,7 @@ a:hover tt, a:hover code {
 div.sphinxsidebar {
     position: fixed;
     margin-left: 0;
+    max-height: calc(100% - var(--alabaster-document-top-margin));
 }
 {%- endif %}
 
@@ -593,6 +595,7 @@ div.sphinxsidebar {
         {%- if theme_fixed_sidebar|lower == 'true' %}
         margin: -20px -30px 20px -30px;
         position: static;
+        max-height: 100%;
         {%- else %}
         margin: 50px -30px -20px -30px;
         {%- endif %}

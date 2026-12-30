@@ -5,6 +5,8 @@ Changelog
 Next release (in development)
 -----------------------------
 
+- :bug:`212` Keep the bottom of fixed sidebars within the desktop viewport.
+
 :git_tag:`1.0.0` -- 2024-07-26
 ------------------------------
 
